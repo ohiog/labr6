@@ -1,0 +1,16 @@
+C:\Users\Aisha\source\repos\Shihahmedova6\Shihahmedova6\bin\Debug\Shihahmedova6.exe.config
+C:\Users\Aisha\source\repos\Shihahmedova6\Shihahmedova6\bin\Debug\Shihahmedova6.exe
+C:\Users\Aisha\source\repos\Shihahmedova6\Shihahmedova6\bin\Debug\Shihahmedova6.pdb
+C:\Users\Aisha\source\repos\Shihahmedova6\Shihahmedova6\bin\Debug\EntityFramework.dll
+C:\Users\Aisha\source\repos\Shihahmedova6\Shihahmedova6\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Aisha\source\repos\Shihahmedova6\Shihahmedova6\bin\Debug\EntityFramework.xml
+C:\Users\Aisha\source\repos\Shihahmedova6\Shihahmedova6\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Aisha\source\repos\Shihahmedova6\Shihahmedova6\obj\Debug\Shihahmedova6.csproj.AssemblyReference.cache
+C:\Users\Aisha\source\repos\Shihahmedova6\Shihahmedova6\obj\Debug\Shihahmedova6.Form1AddUsers.resources
+C:\Users\Aisha\source\repos\Shihahmedova6\Shihahmedova6\obj\Debug\Shihahmedova6.NewFolder1.Form2Authorization.resources
+C:\Users\Aisha\source\repos\Shihahmedova6\Shihahmedova6\obj\Debug\Shihahmedova6.Properties.Resources.resources
+C:\Users\Aisha\source\repos\Shihahmedova6\Shihahmedova6\obj\Debug\Shihahmedova6.csproj.GenerateResource.cache
+C:\Users\Aisha\source\repos\Shihahmedova6\Shihahmedova6\obj\Debug\Shihahmedova6.csproj.CoreCompileInputs.cache
+C:\Users\Aisha\source\repos\Shihahmedova6\Shihahmedova6\obj\Debug\Shihahme.48CB5778.Up2Date
+C:\Users\Aisha\source\repos\Shihahmedova6\Shihahmedova6\obj\Debug\Shihahmedova6.exe
+C:\Users\Aisha\source\repos\Shihahmedova6\Shihahmedova6\obj\Debug\Shihahmedova6.pdb
